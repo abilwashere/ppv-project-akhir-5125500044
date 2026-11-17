@@ -1,43 +1,38 @@
 /*
  * RuangPENS — Pembungkus Pustaka UI
- * Pustaka UI yang digunakan: Bootstrap 5.3.3
+ * Pustaka UI: Bootstrap 5.3.3
  */
 
 export const UIPustaka = {
-  // Mengatur tema halaman
   aturTema(tema) {
-    const temaValid = ["light", "dark"];
-
-    if (!temaValid.includes(tema)) {
-      console.warn("Tema tidak tersedia:", tema);
-      return;
-    }
-
+    if (!["light", "dark"].includes(tema)) return;
     document.documentElement.setAttribute("data-bs-theme", tema);
   },
 
-  // Menampilkan atau menyembunyikan elemen
   tampilkan(elemen, tampil = true) {
     if (!elemen) return;
-
     elemen.classList.toggle("d-none", !tampil);
   },
 
-  // Membuat notifikasi sederhana
+  tombolKode(kode, aksiKlik) {
+    const li = document.createElement("li");
+    const tombol = document.createElement("button");
+
+    tombol.type = "button";
+    tombol.className = "kode-btn";
+    tombol.textContent = kode;
+    tombol.addEventListener("click", aksiKlik);
+
+    li.appendChild(tombol);
+    return li;
+  },
+
   notifikasi(pesan, jenis = "primary") {
-    const jenisValid = [
-      "primary",
-      "success",
-      "danger",
-      "warning",
-      "info"
-    ];
-
+    const jenisValid = ["primary", "success", "danger", "warning", "info"];
     const warna = jenisValid.includes(jenis) ? jenis : "primary";
-    const notifikasi = document.createElement("div");
 
-    notifikasi.className =
-      `alert alert-${warna} alert-dismissible fade show`;
+    const notifikasi = document.createElement("div");
+    notifikasi.className = `alert alert-${warna} alert-dismissible fade show`;
     notifikasi.setAttribute("role", "alert");
     notifikasi.textContent = pesan;
 

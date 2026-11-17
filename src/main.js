@@ -499,18 +499,8 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function tombolKode(kode) {
-    const li = document.createElement("li");
-    const b = document.createElement("button");
-
-    b.type = "button";
-    b.className = "kode-btn";
-    b.textContent = kode;
-
-    b.addEventListener("click", () => cariDariKode(kode));
-
-    li.appendChild(b);
-    return li;
-  }
+  return UIPustaka.tombolKode(kode, () => cariDariKode(kode));
+}
 
   function tampilRiwayat() {
     document.getElementById("riwayatList").replaceChildren(
