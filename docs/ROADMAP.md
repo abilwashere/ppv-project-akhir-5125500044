@@ -14,11 +14,17 @@ Roadmap ini menjelaskan rencana pengembangan RuangPENS dari Sprint P10 hingga P1
 - Membuat daftar aset aplikasi pada `assets/manifest.json`.
 
 ## P11 — JavaScript ES Modules
-**Status: Direncanakan**
+**Status: Selesai**
 
-- Memisahkan kode JavaScript menjadi modul sesuai tanggung jawabnya.
-- Menggunakan `export` dan `import` untuk menghubungkan modul.
-- Menguji kembali fungsi aplikasi setelah pemisahan kode.
+- Memisahkan kode JavaScript aplikasi menjadi beberapa modul berdasarkan tanggung jawab.
+- Membuat modul `data.js` untuk pengelolaan data gedung dan informasi ruangan.
+- Membuat modul `storage.js` untuk pengelolaan localStorage.
+- Membuat modul `pustaka-ui.js` untuk fungsi antarmuka.
+- Menggunakan `export` dan `import` untuk menghubungkan antarmodul.
+- Mengubah entry point aplikasi menjadi `src/main.js` dengan ES Modules.
+- Menguji kembali fitur pencarian, navigasi, riwayat, dan pengaturan suara.
+- Membuat dokumentasi pemetaan modul pada `MODULE_MAP.md`.
+- Melakukan commit, push, dan merge hasil refactor ke branch `master`.
 
 ## P12 — Komponen, Penyimpanan Aman, dan Maintenance
 **Status: Direncanakan**

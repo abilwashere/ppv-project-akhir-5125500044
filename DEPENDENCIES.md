@@ -8,7 +8,7 @@
 - **Sumber:** jsDelivr CDN
 - **URL CSS:** https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css
 - **URL JavaScript:** https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js
-- **Ukuran transfer CSS:** 234 kB (berdasarkan hasil pengamatan pada Chrome DevTools Network; pastikan angka ini berasal dari kolom Size pada request `bootstrap.min.css`, bukan total seluruh request).
+- **Ukuran CSS:** 30 kB ditransfer, 234 kB ukuran file (dibaca dari Chrome DevTools Network)
 
 ### Penggunaan
 
@@ -63,7 +63,7 @@ Bootstrap dipilih karena menyediakan komponen siap pakai, dokumentasi yang jelas
 
 **3. Apa dampak pustaka terhadap ukuran dan performa aplikasi?**
 
-Bootstrap menambah ukuran berkas yang perlu dimuat browser. Ukuran transfer diamati melalui Chrome DevTools Network. Penggunaan komponen yang sesuai kebutuhan membantu menghindari penambahan kode antarmuka secara berlebihan.
+Bootstrap menambah ukuran berkas yang perlu dimuat browser. Ukuran file diamati melalui Chrome DevTools Network (lihat `screenshot/network-bootstrap.png`). Penggunaan komponen yang sesuai kebutuhan membantu menghindari penambahan kode antarmuka secara berlebihan.
 
 **4. Bagaimana memastikan pustaka sesuai dengan aplikasi?**
 
