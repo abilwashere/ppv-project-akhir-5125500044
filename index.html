@@ -150,7 +150,37 @@
   <!-- Bootstrap JavaScript -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-  <!-- Aplikasi RuangPENS menggunakan ES Modules -->
-  <script type="module" src="src/main.js"></script>
-</body>
-</html>
+
+<!-- Konfigurasi data demo RuangPENS -->
+<script>
+  window.DEMO_KIT = {
+    kunciStorage: [
+      "ruangpens:riwayat:v1",
+      "ruangpens:suara:v1"
+    ],
+
+    isiContoh() {
+      // Contoh riwayat pencarian yang valid
+      localStorage.setItem(
+        "ruangpens:riwayat:v1",
+        JSON.stringify([
+          "PS 1.01",
+          "SAW 2.02",
+          "HH 3.03"
+        ])
+      );
+
+      // Mengaktifkan suara aplikasi
+      localStorage.setItem(
+        "ruangpens:suara:v1",
+        "hidup"
+      );
+    }
+  };
+</script>
+
+<!-- Kit Demo -->
+<script src="demo-kit.js"></script>
+
+<!-- Aplikasi RuangPENS menggunakan ES Modules -->
+<script type="module" src="src/main.js"></script>
